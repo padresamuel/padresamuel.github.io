@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bienvenido al Círculo · Junto al Papa</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../estilos.css">
+</head>
+<body data-raiz="../../../" data-seccion="junto">
+<div id="cabecera"></div>
+<section class="heroe"><div class="heroe-txt">
+  <p class="antetitulo">¡Gracias!</p>
+  <h1>Bienvenido al <em>Círculo de Oración</em>.</h1>
+  <p class="entrada">Tu suscripción está activa. En las próximas horas te escribimos por WhatsApp al número que dejaste al pagar para añadirte al grupo privado del Círculo. Mientras tanto, ya puedes entrar en la comunidad.</p>
+  <div class="botones"><a class="boton" id="grupo" href="https://whatsapp.com/channel/0029Vb9DT8B7z4kWSmZ1iD2T">💬 Entrar en la comunidad</a></div>
+  <p class="letra-peq" style="margin-top:1rem">¿Quieres darte de baja? Hazlo cuando quieras en <a href="https://billing.stripe.com/p/login/14A00c3X6bin54QffTbjW00" rel="noopener">este enlace</a>.</p>
+</div></section>
+<div id="pie"></div>
+<script>
+// Enlace de invitación del grupo privado de WhatsApp (con «Aprobar nuevos miembros» activado).
+const GRUPO_WA = "https://whatsapp.com/channel/0029Vb9DT8B7z4kWSmZ1iD2T"; // PROVISIONAL: cambiar por el grupo privado
+if (GRUPO_WA) document.getElementById("grupo").href = GRUPO_WA;
+</script>
+<script src="../../../config.js"></script>
+<script src="../../../partes.js"></script>
+</body>
+</html>

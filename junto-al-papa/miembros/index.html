@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Círculo de Oración · Junto al Papa</title>
+<meta name="description" content="Únete al Círculo de Oración de Junto al Papa: cada mañana, en tu WhatsApp, la oración y la reflexión del día y las fechas importantes de la Iglesia.">
+<meta name="theme-color" content="#3d0c16">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../estilos.css">
+<style>
+.planes{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:900px;margin:2rem auto;padding:0 1.2rem}
+.plan{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:1.6rem;text-align:center}
+.plan .precio{font-family:Cinzel,serif;font-size:2.4rem;margin:.4rem 0}
+.plan ul{text-align:left;line-height:1.7;padding-left:1.2rem}
+.boton[aria-disabled=true]{opacity:.55;pointer-events:none}
+.legal{max-width:760px;margin:2rem auto 3rem;padding:0 1.2rem;font-size:.92rem;opacity:.85;line-height:1.6}
+</style>
+</head>
+<body data-raiz="../../" data-seccion="junto">
+<div id="cabecera"></div>
+<section class="heroe">
+  <div class="heroe-txt">
+    <p class="antetitulo">Junto al Papa · Círculo de Oración</p>
+    <h1>Cada mañana, <em>una oración</em> para tu casa.</h1>
+    <p class="entrada">Un grupo privado de WhatsApp, pequeño y tranquilo, para quienes quieren rezar cada día en familia y además sostener el canal para que siga adelante.</p>
+  </div>
+  <figure class="heroe-obra"><img src="../../fotos/canal_junto.jpg" alt="Junto al Papa" style="width:min(300px,70vw);border-radius:50%;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)"></figure>
+</section>
+
+<div class="planes">
+  <div class="plan">
+    <p class="antetitulo">Miembro del Círculo</p>
+    <p class="precio">4,99 $<small style="font-size:1rem"> / mes</small></p>
+    <ul>
+      <li>La oración y una reflexión breve cada mañana.</li>
+      <li>Aviso de los días importantes: fiestas, santos y tiempos litúrgicos.</li>
+      <li>Oración por la familia y por los enfermos cada semana: puedes pedir por los tuyos.</li>
+      <li>Antes que nadie, las novedades del Papa León XIV.</li>
+    </ul>
+    <a class="boton" id="pagar" href="https://buy.stripe.com/14A00c3X6bin54QffTbjW00" rel="noopener">Unirme al Círculo</a>
+    <p class="letra-peq" style="margin-top:.8rem">Pago seguro con Stripe. Cancelas cuando quieras, en un clic.</p>
+  </div>
+</div>
+
+<section class="hoy-cta">
+  <div>
+    <p class="antetitulo">¿Prefieres lo gratuito?</p>
+    <h2>La comunidad abierta sigue siendo gratis</h2>
+    <p>El canal de WhatsApp gratuito y el calendario de la familia siguen ahí para todos. El Círculo es para quien quiera algo más y ayudar al proyecto.</p>
+  </div>
+  <a class="boton claro" rel="noopener" href="https://whatsapp.com/channel/0029Vb9DT8B7z4kWSmZ1iD2T">💬 Comunidad gratuita</a>
+</section>
+
+<div class="legal">
+  <p><strong>Quiénes somos.</strong> Junto al Papa es un proyecto independiente de divulgación católica creado por Daniel González. No tiene relación oficial con la Santa Sede ni con ninguna diócesis. El Padre Samuel es el personaje que presenta nuestros contenidos.</p>
+  <p><strong>Qué pagas.</strong> La cuota es una suscripción a contenido (las oraciones, reflexiones y avisos del grupo) y una forma de sostener el canal. No es un donativo a la Iglesia ni da derecho a ningún beneficio espiritual: rezamos contigo, pero no prometemos resultados.</p>
+  <p><strong>Cancelar.</strong> Puedes darte de baja cuando quieras desde el enlace del recibo de Stripe o en <a href="https://billing.stripe.com/p/login/14A00c3X6bin54QffTbjW00" rel="noopener">este enlace</a>; dejarás de pagar ese mismo mes. Si tienes cualquier problema, escríbenos y lo resolvemos.</p>
+</div>
+
+<div id="pie"></div>
+<script>
+// Pega aquí el enlace de pago (Payment Link) de Stripe cuando esté creado.
+const STRIPE_LINK = "https://buy.stripe.com/14A00c3X6bin54QffTbjW00";
+if (STRIPE_LINK) { const b = document.getElementById("pagar"); b.href = STRIPE_LINK; b.removeAttribute("aria-disabled"); b.textContent = "Unirme al Círculo"; }
+</script>
+<script src="../../config.js"></script>
+<script src="../../partes.js"></script>
+</body>
+</html>
