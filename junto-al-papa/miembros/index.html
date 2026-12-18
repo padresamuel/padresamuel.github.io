@@ -3,17 +3,25 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Círculo de Oración · Junto al Papa</title>
-<meta name="description" content="Únete al Círculo de Oración de Junto al Papa: cada mañana, en tu WhatsApp, la oración y la reflexión del día y las fechas importantes de la Iglesia.">
+<meta name="description" content="Únete al Círculo de Oración de Junto al Papa: oración cada mañana en tu WhatsApp, consagración de tu familia el 27 de diciembre, novena de fin de año y tus intenciones rezadas con tu nombre.">
 <meta name="theme-color" content="#3d0c16">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../estilos.css">
 <style>
-.planes{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:900px;margin:2rem auto;padding:0 1.2rem}
-.plan{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:1.6rem;text-align:center}
-.plan .precio{font-family:Cinzel,serif;font-size:2.4rem;margin:.4rem 0}
-.plan ul{text-align:left;line-height:1.7;padding-left:1.2rem}
-.boton[aria-disabled=true]{opacity:.55;pointer-events:none}
+.bloque{max-width:900px;margin:2.2rem auto;padding:0 1.2rem}
+.bloque h2{text-align:center}
+.especial{background:linear-gradient(135deg,rgba(184,137,46,.22),rgba(61,12,22,.35));border:1px solid rgba(184,137,46,.55);border-radius:20px;padding:1.6rem 1.8rem}
+.especial ul,.rejilla ul{line-height:1.7;padding-left:1.2rem}
+.rejilla{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.tarjeta{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:1.3rem 1.4rem}
+.tarjeta h3{margin:.1rem 0 .5rem;font-family:Cinzel,serif;font-size:1.05rem;letter-spacing:.04em}
+.plan{max-width:520px;margin:2.4rem auto;background:rgba(255,255,255,.07);border:2px solid #b8892e;border-radius:22px;padding:1.8rem;text-align:center}
+.plan .precio{font-family:Cinzel,serif;font-size:2.6rem;margin:.3rem 0}
+.plan .sello{display:inline-block;background:#b8892e;color:#1b0609;font-weight:800;font-size:.8rem;letter-spacing:.08em;padding:.3rem .8rem;border-radius:99px}
+.pasos{counter-reset:p;list-style:none;padding:0;line-height:1.6}
+.pasos li{counter-increment:p;margin:.6rem 0;padding-left:2.2rem;position:relative}
+.pasos li::before{content:counter(p);position:absolute;left:0;top:0;width:1.6rem;height:1.6rem;border-radius:50%;background:#b8892e;color:#1b0609;font-weight:800;text-align:center;line-height:1.6rem}
 .legal{max-width:760px;margin:2rem auto 3rem;padding:0 1.2rem;font-size:.92rem;opacity:.85;line-height:1.6}
 </style>
 </head>
@@ -23,47 +31,81 @@
   <div class="heroe-txt">
     <p class="antetitulo">Junto al Papa · Círculo de Oración</p>
     <h1>Cada mañana, <em>una oración</em> para tu casa.</h1>
-    <p class="entrada">Un grupo privado de WhatsApp, pequeño y tranquilo, para quienes quieren rezar cada día en familia y además sostener el canal para que siga adelante.</p>
+    <p class="entrada">Un grupo privado de WhatsApp, pequeño y tranquilo, para rezar cada día en familia. Sin aplicaciones que instalar, sin cadenas y sin ruido: llega al WhatsApp que ya usas.</p>
+    <a class="boton" href="#unirme">Quiero unirme</a>
   </div>
   <figure class="heroe-obra"><img src="../../fotos/canal_junto.jpg" alt="Junto al Papa" style="width:min(300px,70vw);border-radius:50%;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)"></figure>
 </section>
 
-<div class="planes">
-  <div class="plan">
-    <p class="antetitulo">Miembro del Círculo</p>
-    <p class="precio">4,99 $<small style="font-size:1rem"> / mes</small></p>
+<section class="bloque">
+  <div class="especial">
+    <p class="antetitulo">Especial de fin de año</p>
+    <h2 style="text-align:left;margin-top:.2rem">Empezamos con tu familia</h2>
     <ul>
-      <li>La oración y una reflexión breve cada mañana.</li>
-      <li>Aviso de los días importantes: fiestas, santos y tiempos litúrgicos.</li>
-      <li>Oración por la familia y por los enfermos cada semana: puedes pedir por los tuyos.</li>
-      <li>Antes que nadie, las novedades del Papa León XIV.</li>
+      <li>🏠 <strong>Domingo 27 de diciembre, fiesta de la Sagrada Familia:</strong> consagramos juntos a cada familia del Círculo, una a una, con sus apellidos.</li>
+      <li>✨ <strong>Novena de fin de año, del 24 de diciembre al 1 de enero:</strong> un mensaje cada día para cerrar el año dando gracias.</li>
+      <li>🕯️ <strong>1 de enero, Santa María, Madre de Dios:</strong> oración para empezar el 2027 en familia.</li>
+      <li>👑 <strong>6 de enero, Epifanía:</strong> la bendición de la casa con tiza (20+C+M+B+27), explicada paso a paso.</li>
     </ul>
-    <a class="boton" id="pagar" href="https://buy.stripe.com/14A00c3X6bin54QffTbjW00" rel="noopener">Unirme al Círculo</a>
-    <p class="letra-peq" style="margin-top:.8rem">Pago seguro con Stripe. Cancelas cuando quieras, en un clic.</p>
   </div>
+</section>
+
+<section class="bloque">
+  <h2>Lo que recibes en el Círculo</h2>
+  <div class="rejilla">
+    <div class="tarjeta"><h3>Cada día</h3><ul>
+      <li>🌅 La oración de la mañana y una reflexión breve del Evangelio.</li>
+      <li>📅 El santo del día y aviso de las fiestas importantes.</li>
+    </ul></div>
+    <div class="tarjeta"><h3>Cada semana</h3><ul>
+      <li>🕊️ Lo que dijo el Papa León XIV, explicado con sencillez y con fuente oficial.</li>
+      <li>🙏 Domingo de intenciones: rezamos por las tuyas, con tu nombre.</li>
+      <li>❓ Tus preguntas sobre la fe, respondidas personalmente.</li>
+      <li>🎧 Una oración en audio cada viernes para rezar en familia.</li>
+    </ul></div>
+    <div class="tarjeta"><h3>Tus regalos</h3><ul>
+      <li>🎁 El Escudo de tu familia con tu apellido, listo para imprimir.</li>
+      <li>📆 El Calendario de la familia 2027 en versión imprimible.</li>
+      <li>🎂 En tu cumpleaños o tu santo, todo el Círculo reza por ti.</li>
+      <li>🗳️ Votas los temas de los próximos vídeos.</li>
+    </ul></div>
+  </div>
+</section>
+
+<div class="plan" id="unirme">
+  <span class="sello">PRECIO DE FUNDADOR</span>
+  <p class="precio">4,99 $<small style="font-size:1rem"> / mes</small></p>
+  <p>Menos de 17 centavos al día. Si entras <strong>antes del 6 de enero</strong>, mantienes este precio para siempre mientras sigas en el Círculo.</p>
+  <a class="boton" id="pagar" href="https://buy.stripe.com/14A00c3X6bin54QffTbjW00" rel="noopener">Unirme al Círculo</a>
+  <p class="letra-peq" style="margin-top:.8rem">Pago seguro con Stripe. Te das de baja cuando quieras, en un clic.</p>
 </div>
+
+<section class="bloque">
+  <h2>Cómo entras</h2>
+  <ol class="pasos">
+    <li>Pulsa «Unirme al Círculo» y paga con tarjeta. Te pedimos tu nombre y tu WhatsApp.</li>
+    <li>Al terminar llegas a una página con el botón para entrar en el grupo privado.</li>
+    <li>Pides entrar, comprobamos tu pago y te damos la bienvenida con tus regalos.</li>
+  </ol>
+  <p style="text-align:center;opacity:.85">Sobre las preguntas: te respondemos con el Catecismo y lo que ha dicho el Papa, citando siempre la fuente. Para la confesión, los sacramentos o decisiones de conciencia te orientamos a tu párroco.</p>
+</section>
 
 <section class="hoy-cta">
   <div>
     <p class="antetitulo">¿Prefieres lo gratuito?</p>
     <h2>La comunidad abierta sigue siendo gratis</h2>
-    <p>El canal de WhatsApp gratuito y el calendario de la familia siguen ahí para todos. El Círculo es para quien quiera algo más y ayudar al proyecto.</p>
+    <p>El canal de WhatsApp gratuito y el calendario de la familia siguen ahí para todos. Nadie pierde nada. El Círculo es para quien quiera algo más y ayudar al proyecto.</p>
   </div>
   <a class="boton claro" rel="noopener" href="https://whatsapp.com/channel/0029Vb9DT8B7z4kWSmZ1iD2T">💬 Comunidad gratuita</a>
 </section>
 
 <div class="legal">
-  <p><strong>Quiénes somos.</strong> Junto al Papa es un proyecto independiente de divulgación católica creado por Daniel González. No tiene relación oficial con la Santa Sede ni con ninguna diócesis. El Padre Samuel es el personaje que presenta nuestros contenidos.</p>
-  <p><strong>Qué pagas.</strong> La cuota es una suscripción a contenido (las oraciones, reflexiones y avisos del grupo) y una forma de sostener el canal. No es un donativo a la Iglesia ni da derecho a ningún beneficio espiritual: rezamos contigo, pero no prometemos resultados.</p>
-  <p><strong>Cancelar.</strong> Puedes darte de baja cuando quieras desde el enlace del recibo de Stripe o en <a href="https://billing.stripe.com/p/login/14A00c3X6bin54QffTbjW00" rel="noopener">este enlace</a>; dejarás de pagar ese mismo mes. Si tienes cualquier problema, escríbenos y lo resolvemos.</p>
+  <p><strong>Quiénes somos.</strong> Junto al Papa es un proyecto independiente de divulgación católica creado por Daniel González. No tiene relación oficial con la Santa Sede ni con ninguna diócesis. El Padre Samuel es el personaje que presenta nuestros contenidos; las respuestas del grupo las da el equipo de Junto al Papa.</p>
+  <p><strong>Qué pagas.</strong> La cuota es una suscripción a contenido (las oraciones, reflexiones, avisos y regalos del grupo) y una forma de sostener el canal. No es un donativo a la Iglesia ni da derecho a ningún beneficio espiritual: rezamos contigo, pero no prometemos resultados.</p>
+  <p><strong>Cancelar.</strong> Puedes darte de baja cuando quieras en <a href="https://billing.stripe.com/p/login/14A00c3X6bin54QffTbjW00" rel="noopener">este enlace</a> o desde el recibo de Stripe; no se te cobra el mes siguiente. Si tienes cualquier problema, escríbenos y lo resolvemos.</p>
 </div>
 
 <div id="pie"></div>
-<script>
-// Pega aquí el enlace de pago (Payment Link) de Stripe cuando esté creado.
-const STRIPE_LINK = "https://buy.stripe.com/14A00c3X6bin54QffTbjW00";
-if (STRIPE_LINK) { const b = document.getElementById("pagar"); b.href = STRIPE_LINK; b.removeAttribute("aria-disabled"); b.textContent = "Unirme al Círculo"; }
-</script>
 <script src="../../config.js"></script>
 <script src="../../partes.js"></script>
 </body>

@@ -12,15 +12,21 @@
 <section class="heroe"><div class="heroe-txt">
   <p class="antetitulo">¡Gracias!</p>
   <h1>Bienvenido al <em>Círculo de Oración</em>.</h1>
-  <p class="entrada">Tu suscripción está activa. En las próximas horas te escribimos por WhatsApp al número que dejaste al pagar para añadirte al grupo privado del Círculo. Mientras tanto, ya puedes entrar en la comunidad.</p>
-  <div class="botones"><a class="boton" id="grupo" href="https://whatsapp.com/channel/0029Vb9DT8B7z4kWSmZ1iD2T">💬 Entrar en la comunidad</a></div>
+  <p class="entrada" id="texto">Tu suscripción está activa. Pulsa el botón para pedir entrar en el grupo privado: comprobamos tu pago y te damos la bienvenida con tus regalos (el Escudo de tu familia y el Calendario 2027).</p>
+  <div class="botones"><a class="boton" id="grupo" rel="noopener" href="#">💬 Entrar en el grupo privado</a></div>
+  <p class="entrada" style="font-size:1rem;margin-top:1.2rem">Ya cuentas para la <strong>consagración de las familias del domingo 27 de diciembre</strong>. Cuando entres, escríbenos tus apellidos y tus intenciones.</p>
   <p class="letra-peq" style="margin-top:1rem">¿Quieres darte de baja? Hazlo cuando quieras en <a href="https://billing.stripe.com/p/login/14A00c3X6bin54QffTbjW00" rel="noopener">este enlace</a>.</p>
 </div></section>
 <div id="pie"></div>
 <script>
-// Enlace de invitación del grupo privado de WhatsApp (con «Aprobar nuevos miembros» activado).
-const GRUPO_WA = "https://whatsapp.com/channel/0029Vb9DT8B7z4kWSmZ1iD2T"; // PROVISIONAL: cambiar por el grupo privado
-if (GRUPO_WA) document.getElementById("grupo").href = GRUPO_WA;
+// Enlace de invitación del GRUPO PRIVADO de WhatsApp (con «Aprobar nuevos miembros» activado).
+// Mientras esté vacío, la página explica que les escribimos nosotros.
+const GRUPO_WA = "";
+if (GRUPO_WA) { document.getElementById("grupo").href = GRUPO_WA; }
+else {
+  document.getElementById("texto").textContent = "Tu suscripción está activa. En las próximas horas te escribimos por WhatsApp al número que dejaste al pagar para añadirte al grupo privado y darte tus regalos (el Escudo de tu familia y el Calendario 2027). Mientras tanto, puedes seguir la comunidad gratuita.";
+  const g = document.getElementById("grupo"); g.href = "https://whatsapp.com/channel/0029Vb9DT8B7z4kWSmZ1iD2T"; g.textContent = "💬 Comunidad gratuita";
+}
 </script>
 <script src="../../../config.js"></script>
 <script src="../../../partes.js"></script>
