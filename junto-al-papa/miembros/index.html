@@ -22,8 +22,8 @@
 .pasos{counter-reset:p;list-style:none;padding:0;line-height:1.6}
 .pasos li{counter-increment:p;margin:.6rem 0;padding-left:2.2rem;position:relative}
 .pasos li::before{content:counter(p);position:absolute;left:0;top:0;width:1.6rem;height:1.6rem;border-radius:50%;background:#b8892e;color:#1b0609;font-weight:800;text-align:center;line-height:1.6rem}
-.selector{display:inline-flex;background:rgba(0,0,0,.08);border-radius:99px;padding:4px;margin:1rem 0 .2rem;gap:4px}
-.selector button{border:0;background:transparent;padding:.55rem 1.2rem;border-radius:99px;font:inherit;font-weight:700;cursor:pointer;color:inherit}
+.selector{display:flex;width:max-content;margin:.6rem 0 .2rem auto;background:rgba(0,0,0,.06);border-radius:99px;padding:3px;gap:3px;font-size:.85rem}
+.selector button{border:0;background:transparent;padding:.4rem .9rem;border-radius:99px;font:inherit;font-weight:700;cursor:pointer;color:inherit}
 .selector button.activo{background:#3d0c16;color:#fff}
 .cambio{margin:.7rem 0 0;font-size:.8rem;opacity:.55}.cambio a{color:inherit;text-decoration:underline}
 .ahorro{background:#b8892e;color:#1b0609;border-radius:99px;padding:.1rem .45rem;font-size:.75rem;margin-left:.3rem}
@@ -81,13 +81,14 @@
   <img src="../../fotos/samuel_junto.jpg" alt="Padre Samuel" style="width:96px;height:96px;border-radius:50%;border:4px solid #b8892e;display:block;margin:0 auto .6rem;object-fit:cover">
   <p style="margin:0 0 .9rem;font-style:italic;opacity:.8">«Te espero dentro del Círculo.» · Padre Samuel</p>
   <span class="sello">PRECIO DE FUNDADOR</span>
-  <div style="display:none">
+  <div class="selector" role="group" aria-label="Forma de pago">
+    <button type="button" data-p="ano" class="activo">Anual <span class="ahorro">−33 %</span></button>
+    <button type="button" data-p="mes">Mensual</button>
   </div>
   <p class="precio"><span id="cifra">3,33 $</span><small style="font-size:1rem"> / mes</small></p>
   <p id="detalle"><strong>39,99 $ al año</strong>, en un solo pago. Ahorras 19,89 $ frente al plan mensual (59,88 $ al año).</p>
   <p>Si entras <strong>antes del 6 de enero</strong>, mantienes tu precio para siempre mientras sigas en el Círculo.</p>
   <a class="boton" id="pagar" href="https://buy.stripe.com/7sY9AM9hqgCH8h20kZbjW01" rel="noopener">Unirme al Círculo</a>
-  <p class="cambio"><a href="#unirme" id="cambiar">Prefiero pagar mes a mes</a></p>
   <p class="letra-peq" style="margin-top:.8rem">Pago seguro con Stripe. Te das de baja cuando quieras, en un clic.</p>
 </div>
 <script>
@@ -96,16 +97,13 @@
     mes: {cifra:"4,99 $", detalle:"Se cobra <strong>4,99 $ cada mes</strong>. Menos de 17 centavos al día.", link:"https://buy.stripe.com/14A00c3X6bin54QffTbjW00"},
     ano: {cifra:"3,33 $", detalle:"<strong>39,99 $ al año</strong>, en un solo pago. Ahorras 19,89 $ frente al plan mensual (59,88 $ al año).", link:"https://buy.stripe.com/7sY9AM9hqgCH8h20kZbjW01"}
   };
-  let actual = "ano";
-  document.getElementById("cambiar").addEventListener("click", e => {
-    e.preventDefault();
-    actual = actual === "ano" ? "mes" : "ano";
-    const p = planes[actual];
+  document.querySelectorAll(".selector button").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll(".selector button").forEach(x => x.classList.toggle("activo", x === b));
+    const p = planes[b.dataset.p];
     document.getElementById("cifra").textContent = p.cifra;
     document.getElementById("detalle").innerHTML = p.detalle;
     document.getElementById("pagar").href = p.link;
-    e.target.textContent = actual === "ano" ? "Prefiero pagar mes a mes" : "Volver al plan anual (ahorras un 33 %)";
-  });
+  }));
 })();
 </script>
 
